@@ -1,31 +1,33 @@
+import java.util.Scanner;
+
 public class App {
     public static void main(String[] args) throws Exception {
-    }
-    public class elev {
-        String Namn;    
-        String Personnummer;
-        String Email;
-        String mobilnummer;
-        String Klass;
-        String Program;
 
-        public elev(String Namn, String Personnummer, String Email, String mobilnummer, String klass, String Program) {
-        this.Namn = Namn;
-        this.Personnummer = Personnummer;
-        this.Email = Email;
-        this.mobilnummer = mobilnummer;
-        this.Klass = klass;
-        this.Program = Program;
-    }
-    //     public void skrivUtInfo() {
-    //     System.out.println("Elevinfo:");
-    //     System.out.println("Namn: " + namn);
-    //     System.out.println("Personnummer: " + personnummer);
-    //     System.out.println("Email: " + email);
-    //     System.out.println("Mobilnummer: " + mobilnummer);
-    //     System.out.println("Klass: " + klass);
-    //     System.out.println("Program: " + program);
-    // }
-    }
+    Scanner input = new Scanner(System.in);
 
+    System.out.println("Registrera en elev");
+    System.out.print("Ange Namn: ");
+    String Namn = input.nextLine();
+
+    System.out.print("Ange personnummer: ");
+    String personnummer = input.nextLine();
+
+    System.out.print("Ange email: ");
+    String Email = input.nextLine();
+
+    System.out.print("Ange mobilnummer: ");
+    String Mobilnummer = input.nextLine();
+
+    System.out.print("Ange klass: ");
+    String Klass = input.nextLine();
+
+    System.out.print("Ange program: ");
+    String Program = input.nextLine();
+
+    Elev elev1 = new Elev(namn, personnummer, email, mobilnummer, klass, program);
+
+    System.out.println(" Eleven är registerad ");
+    elev1.skrivUtInfo();
+    input.close();
+    }
 }
